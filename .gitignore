@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# 装配脚本在目标仓库里生成，不进本仓
+calendar-assembly.json
+
+# 本地录屏素材
+recordings/
+
+# 内部底稿不随公开仓库发布
+materials/internal/

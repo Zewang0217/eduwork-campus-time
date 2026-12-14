@@ -1,0 +1,58 @@
+{
+  "$comment": "把 plugins 与 skills 两个数组的条目追加到目标仓库的分发/开发装配配置里。root 值取决于目标仓库：公版 EduWork 用 core，机构版 EduWork-ECNU 里公版内容仍用 core、机构内容用 edition。本文件不自动生效。",
+  "plugins": [
+    {
+      "root": "core",
+      "source": "dsh-plugins/calendar",
+      "id": "eduwork-calendar",
+      "name": "@eduwork/dsh-calendar",
+      "config": {}
+    },
+    {
+      "root": "core",
+      "source": "dsh-plugins/calendar-subscriptions",
+      "id": "eduwork-calendar-subscriptions",
+      "name": "@eduwork/dsh-calendar-subscriptions",
+      "config": {}
+    },
+    {
+      "root": "core",
+      "source": "packages/dsh-academic-calendar",
+      "id": "eduwork-academic-calendar",
+      "name": "@eduwork/dsh-academic-calendar",
+      "config": {}
+    },
+    {
+      "root": "edition",
+      "source": "edition/plugins/ecnu-calendar",
+      "id": "ecnu-calendar",
+      "name": "@chatecnu-work/dsh-ecnu-calendar",
+      "config": {}
+    }
+  ],
+  "skills": [
+    {
+      "name": "calendar-management",
+      "sourcePackage": "@eduwork/dsh-calendar",
+      "sourcePath": "skills/calendar-management",
+      "defaultEnabled": true
+    },
+    {
+      "name": "calendar-subscriptions",
+      "sourcePackage": "@eduwork/dsh-calendar-subscriptions",
+      "sourcePath": "skills/calendar-subscriptions",
+      "defaultEnabled": true
+    },
+    {
+      "name": "academic-calendar",
+      "sourcePackage": "@eduwork/dsh-academic-calendar",
+      "sourcePath": "skills/academic-calendar",
+      "defaultEnabled": true
+    },
+    {
+      "name": "course-prep",
+      "source": "../../skills/course-prep",
+      "defaultEnabled": true
+    }
+  ]
+}
